@@ -1,0 +1,60 @@
+public class Test extends java.lang.Object
+{
+
+    public void <init>()
+    {
+        Test r0;
+
+        r0 := @this: Test;
+
+        specialinvoke r0.<java.lang.Object: void <init>()>();
+
+        return;
+    }
+
+    public static void main(java.lang.String[])
+    {
+        java.io.PrintStream $r4;
+        Node $r0, $r1, r2, $r9;
+        java.lang.String[] r3;
+        int $i0;
+        java.lang.String $r5, $r6, $r7, $r8;
+
+        r3 := @parameter0: java.lang.String[];
+
+        $r0 = new Node;
+
+        specialinvoke $r0.<Node: void <init>()>();
+
+        $r1 = new Node;
+
+        specialinvoke $r1.<Node: void <init>()>();
+
+        $r0.<Node: Node f1> = $r1;
+
+        r2 = $r0.<Node: Node f1>;
+
+        $i0 = lengthof r3;
+
+        if $i0 <= 0 goto label1;
+
+        goto label1;
+
+     label1:
+        $r9 = $r0.<Node: Node f1>;
+
+        $r4 = <java.lang.System: java.io.PrintStream err>;
+
+        $r7 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>($r0);
+
+        $r6 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>(r2);
+
+        $r5 = staticinvoke <java.lang.String: java.lang.String valueOf(java.lang.Object)>($r9);
+
+        $r8 = dynamicinvoke "makeConcatWithConstants" <java.lang.String (java.lang.String,java.lang.String,java.lang.String)>($r7, $r6, $r5) <java.lang.invoke.StringConcatFactory: java.lang.invoke.CallSite makeConcatWithConstants(java.lang.invoke.MethodHandles$Lookup,java.lang.String,java.lang.invoke.MethodType,java.lang.String,java.lang.Object[])>("Test completed: \u0001 \u0001 \u0001");
+
+        virtualinvoke $r4.<java.io.PrintStream: void println(java.lang.String)>($r8);
+
+        return;
+    }
+}

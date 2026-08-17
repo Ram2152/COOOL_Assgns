@@ -1,0 +1,35 @@
+class Test$B extends java.lang.Object
+{
+    Test$A a;
+
+    void <init>()
+    {
+        Test$B r0;
+
+        r0 := @this: Test$B;
+
+        specialinvoke r0.<java.lang.Object: void <init>()>();
+
+        return;
+    }
+
+    void foo(Test$B)
+    {
+        Test$A $r0;
+        Test$B r1, r2;
+
+        r2 := @this: Test$B;
+
+        r1 := @parameter0: Test$B;
+
+        $r0 = new Test$A;
+
+        specialinvoke $r0.<Test$A: void <init>()>();
+
+        r1.<Test$B: Test$A a> = $r0;
+
+        <Test: Test$B global> = r1;
+
+        return;
+    }
+}

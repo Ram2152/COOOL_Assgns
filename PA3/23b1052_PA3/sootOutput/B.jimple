@@ -1,0 +1,41 @@
+class B extends java.lang.Object
+{
+    A y;
+
+    void <init>()
+    {
+        B r0;
+
+        r0 := @this: B;
+
+        specialinvoke r0.<java.lang.Object: void <init>()>();
+
+        return;
+    }
+
+    void foo(A)
+    {
+        A r0, $r1, $r2, $r4;
+        B r3;
+
+        r3 := @this: B;
+
+        r0 := @parameter0: A;
+
+        $r2 = r0.<A: A x>;
+
+        $r1 = new A;
+
+        specialinvoke $r1.<A: void <init>()>();
+
+        $r2.<A: A x> = $r1;
+
+        $r4 = new A;
+
+        specialinvoke $r4.<A: void <init>()>();
+
+        r3.<B: A y> = $r4;
+
+        return;
+    }
+}

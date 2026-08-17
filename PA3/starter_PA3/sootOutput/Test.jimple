@@ -1,0 +1,41 @@
+public class Test extends java.lang.Object
+{
+
+    public void <init>()
+    {
+        Test r0;
+
+        r0 := @this: Test;
+
+        specialinvoke r0.<java.lang.Object: void <init>()>();
+
+        return;
+    }
+
+    public static void main(java.lang.String[])
+    {
+        A $r1, $r2;
+        B $r0;
+        java.lang.String[] r3;
+
+        r3 := @parameter0: java.lang.String[];
+
+        $r0 = new B;
+
+        specialinvoke $r0.<B: void <init>()>();
+
+        $r1 = new A;
+
+        specialinvoke $r1.<A: void <init>()>();
+
+        $r2 = new A;
+
+        specialinvoke $r2.<A: void <init>()>();
+
+        $r1.<A: A x> = $r2;
+
+        virtualinvoke $r0.<B: void foo(A)>($r1);
+
+        return;
+    }
+}

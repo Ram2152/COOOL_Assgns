@@ -1,0 +1,5 @@
+Soot started on Fri Mar 20 22:43:27 UTC 2026
+Soot finished on Fri Mar 20 22:43:28 UTC 2026
+Soot has run for 0 min. 0 sec.
+Test:main
+14:$r0.<Node: Node f1> r4

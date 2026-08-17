@@ -1,0 +1,82 @@
+public class Test extends java.lang.Object
+{
+    Test f1;
+
+    public void <init>()
+    {
+        Test r0;
+
+        r0 := @this: Test;
+
+        specialinvoke r0.<java.lang.Object: void <init>()>();
+
+        return;
+    }
+
+    public static void main(java.lang.String[])
+    {
+        java.lang.String[] r7;
+        Test $r0, $r1, r2, r3, $r4, $r5, r6;
+
+        r7 := @parameter0: java.lang.String[];
+
+        $r0 = new Test;
+
+        specialinvoke $r0.<Test: void <init>()>();
+
+        $r1 = new Test;
+
+        specialinvoke $r1.<Test: void <init>()>();
+
+        $r0.<Test: Test f1> = $r1;
+
+        r2 = $r0.<Test: Test f1>;
+
+        r3 = $r0.<Test: Test f1>;
+
+        $r4 = new Test;
+
+        specialinvoke $r4.<Test: void <init>()>();
+
+        r2.<Test: Test f1> = $r4;
+
+        $r5 = new Test;
+
+        specialinvoke $r5.<Test: void <init>()>();
+
+        r3.<Test: Test f1> = $r5;
+
+        virtualinvoke $r0.<Test: void foo(Test,Test)>(r2, r3);
+
+        r6 = $r0.<Test: Test f1>;
+
+        return;
+    }
+
+    void foo(Test, Test)
+    {
+        Test $r0, r1, $r2, r3, r4, r5, r6;
+
+        r4 := @this: Test;
+
+        r1 := @parameter0: Test;
+
+        r5 := @parameter1: Test;
+
+        $r0 = new Test;
+
+        specialinvoke $r0.<Test: void <init>()>();
+
+        $r2 = new Test;
+
+        specialinvoke $r2.<Test: void <init>()>();
+
+        $r0.<Test: Test f1> = $r2;
+
+        r6 = $r0.<Test: Test f1>;
+
+        r3 = $r0.<Test: Test f1>;
+
+        return;
+    }
+}

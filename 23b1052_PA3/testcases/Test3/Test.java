@@ -1,0 +1,13 @@
+class A {
+    int f;
+}
+
+class Test {
+    public static void main(String[] args) {
+        A a = new A();
+        A c = new A();
+        A b = a;
+
+        b.f = 10;
+    }
+}

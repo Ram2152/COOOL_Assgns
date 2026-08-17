@@ -1,0 +1,16 @@
+class Node extends java.lang.Object
+{
+    Node f1;
+    int f2;
+
+    void <init>()
+    {
+        Node r0;
+
+        r0 := @this: Node;
+
+        specialinvoke r0.<java.lang.Object: void <init>()>();
+
+        return;
+    }
+}

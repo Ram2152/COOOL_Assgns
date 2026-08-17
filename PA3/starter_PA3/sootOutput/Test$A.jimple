@@ -1,0 +1,15 @@
+class Test$A extends java.lang.Object
+{
+    int x;
+
+    void <init>()
+    {
+        Test$A r0;
+
+        r0 := @this: Test$A;
+
+        specialinvoke r0.<java.lang.Object: void <init>()>();
+
+        return;
+    }
+}
